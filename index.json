@@ -1,4 +1,69 @@
 {
  "format": 1,
- "decks": []
+ "decks": [
+  {
+   "id": "darija-peace-corps",
+   "version": 1,
+   "title": "Moroccan Arabic (Peace Corps)",
+   "description": "The words and phrases of the Peace Corps Morocco Moroccan Arabic textbook (2011), checked, with pictures, example sentences and audio.",
+   "language": "Moroccan Darija",
+   "varieties": [
+    "darija"
+   ],
+   "counts": {
+    "words": 424,
+    "phrases": 304,
+    "pictures": 694,
+    "audio": 2420
+   },
+   "licence": "CC BY-SA 4.0",
+   "created": "2026-11-26T16:41:44+00:00",
+   "panko": "0.1.0",
+   "picture_licences": {
+    "drawn for Panko": 395,
+    "Pexels License": 148,
+    "Pixabay Content License": 102,
+    "CC BY-SA": 29,
+    "public domain": 11,
+    "CC BY": 6,
+    "CC BY-ND": 1,
+    "CC BY-NC-SA": 1,
+    "CC BY-NC-ND": 1
+   },
+   "audio": true,
+   "files": [
+    {
+     "name": "darija-peace-corps-v1.panko.zip",
+     "kind": "pack",
+     "bytes": 112281021,
+     "sha256": "95529e02f0cf7399b9ba136e26d8ce9c9dcde2b0886bd1d4c29af1355ea06fbe",
+     "url": "https://github.com/NotAHill/panko-decks/releases/download/darija-peace-corps-v1/darija-peace-corps-v1.panko.zip"
+    },
+    {
+     "name": "darija-peace-corps-v1.apkg",
+     "kind": "apkg",
+     "bytes": 110245479,
+     "sha256": "e9357752397fb3749cff3898d5efd6183a35b190b0b2dcc4cd4968ab1c21b69f",
+     "url": "https://github.com/NotAHill/panko-decks/releases/download/darija-peace-corps-v1/darija-peace-corps-v1.apkg"
+    }
+   ],
+   "samples": [
+    {
+     "ar": "قهوة كحلة",
+     "tl": "qhwa k7la",
+     "gloss": "black coffee"
+    },
+    {
+     "ar": "مزروب",
+     "tl": "mzrub",
+     "gloss": "in a hurry"
+    },
+    {
+     "ar": "مسجّلة",
+     "tl": "msejjla",
+     "gloss": "radio-cassette player, tape recorder"
+    }
+   ]
+  }
+ ]
 }
