@@ -12,6 +12,14 @@ newer version later updates the cards you already have instead of adding copies.
 
 ## With Panko
 
+Panko runs on your own computer (free, no account) or on a hosted Panko you've been invited to. To install it:
+
+```bash
+uv tool install pankohub     # the command is `panko`; then `panko hub` opens it in your browser
+```
+
+Then, in the terminal:
+
 ```bash
 panko library list                       # the decks here, and which fit your Panko
 panko library get darija-peace-corps     # download one (checked against index.json) and add it
@@ -19,13 +27,26 @@ panko library get darija-peace-corps     # download one (checked against index.j
 
 Or open **Library** in `panko hub`. Adding a deck works like adding any source: a word you already have keeps your
 card (and gains the deck's sentences), a near one waits for you to decide, a word you rejected stays rejected, and
-the rest land in your inbox. From there you keep building your own deck.
+the rest land in your inbox. From there you keep building your own deck: add your own lessons, a teacher's
+sheets or a textbook, and Panko adds only the words you don't have yet. The hub's **help** page explains each step.
 
 ## What's here
 
 - `index.json`: the list of decks (counts, licences, sizes, sha256 of each file, a few sample cards). Panko reads it.
 - The files themselves are attached to [Releases](https://github.com/NotAHill/panko-decks/releases), one release per
   deck version: a `.panko.zip` (for Panko) and an `.apkg` (for Anki).
+
+## Add a deck
+
+Built a deck with Panko that others could use? `panko publish` makes everything a release here needs (the
+`.panko.zip`, the `.apkg`, the `index.json` entry and a report) and checks it first: every photo's licence, no private
+sentences, no names.
+
+```bash
+panko publish my-deck --title "Darija: food" --tag topic::food --dry-run   # what goes in, what's left out
+```
+
+Drop `--dry-run` to build it, then open an issue or a pull request here with the files. Nothing is uploaded for you.
 
 ## Licences
 
@@ -37,4 +58,5 @@ the rest land in your inbox. From there you keep building your own deck.
   no-derivatives (ND): the decks are free, and they stay free.
 - **Drawings** were made for Panko with an image model. **Audio** is speech synthesis.
 
-Found a wrong card? Open an issue with the card's word and what's wrong.
+Found a wrong card? [Open an issue](https://github.com/NotAHill/panko-decks/issues) with the deck, the card's word
+and what's wrong. A problem with Panko itself goes to [Panko's issues](https://github.com/NotAHill/panko/issues).
