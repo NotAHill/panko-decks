@@ -1,8 +1,16 @@
 # Panko decks
 
-Ready-made Anki decks for **Moroccan Darija**, built and checked with
-[Panko](https://github.com/NotAHill/panko). Every card has an example sentence, most have a picture, and the
-words and sentences are read aloud.
+Ready-made Anki decks built and checked with [Panko](https://github.com/NotAHill/panko), for any language Panko
+teaches. Every card has an example sentence, most have a picture, and the words and sentences are read aloud.
+
+## The decks
+
+| Language | Deck | What's in it |
+|---|---|---|
+| Moroccan Darija | Moroccan Arabic (Peace Corps), `darija-peace-corps` | 424 words and 304 phrases from the Peace Corps Morocco textbook |
+
+Only Darija so far: the library is new, and decks come from learners who build one with Panko. A deck for your
+language could be the first (see [Add a deck](#add-a-deck)). `index.json` is the full, current list.
 
 ## With Anki only
 
@@ -21,14 +29,15 @@ uv tool install pankohub     # the command is `panko`; then `panko hub` opens it
 Then, in the terminal:
 
 ```bash
-panko library list                       # the decks here, and which fit your Panko
+panko library list                       # the decks here; the ones for your languages are marked
 panko library get darija-peace-corps     # download one (checked against index.json) and add it
 ```
 
-Or open **Library** in `panko hub`. Adding a deck works like adding any source: a word you already have keeps your
-card (and gains the deck's sentences), a near one waits for you to decide, a word you rejected stays rejected, and
-the rest land in your inbox. From there you keep building your own deck: add your own lessons, a teacher's
-sheets or a textbook, and Panko adds only the words you don't have yet. The hub's **help** page explains each step.
+Or open **Library** in `panko hub`: decks for the languages you learn come first, the rest are folded away. Adding a
+deck works like adding any source: a word you already have keeps your card (and gains the deck's sentences), a near
+one waits for you to decide, a word you rejected stays rejected, and the rest land in your inbox. From there you
+keep building your own deck: add your own lessons, a teacher's sheets or a textbook, and Panko adds only the words
+you don't have yet. The hub's **help** page explains each step.
 
 ## What's here
 
@@ -43,7 +52,7 @@ Built a deck with Panko that others could use? `panko publish` makes everything 
 sentences, no names.
 
 ```bash
-panko publish my-deck --title "Darija: food" --tag topic::food --dry-run   # what goes in, what's left out
+panko publish my-deck --title "Spanish: food" --tag topic::food --dry-run   # what goes in, what's left out
 ```
 
 Drop `--dry-run` to build it, then open an issue or a pull request here with the files. Nothing is uploaded for you.
